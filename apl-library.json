@@ -1,0 +1,20 @@
+{
+  "name": "python_osc",
+  "package": "python-osc",
+  "version": "1.0.0",
+  "title": "مكتبة python_osc — مكتبة pythonosc للغة APL للغة APL",
+  "description": "مكتبة pythonosc للغة APL. كلمات عربية للغة APL تلف حزمة pythonosc.",
+  "entry": "python_osc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-osc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_osc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_osc"
+}
